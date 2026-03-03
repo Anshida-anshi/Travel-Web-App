@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TravelGo - Explore the World</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header>
+        <div class="container">
+            <h1 class="logo">TravelGo</h1>
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="hamburger" onclick="toggleMenu()">
+                ☰
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+    
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Explore the World with Ease</h2>
+                <p>Your journey begins here. Discover amazing destinations at exclusive deals.</p>
+                <a href="#destinations" class="btn">Start Exploring</a>
+            </div>
+        </section>
+
+        
+        <section id="features" class="features">
+            <h2>Why Choose TravelGo?</h2>
+            <div class="feature-container">
+                <div class="feature-box">
+                    <h3>Easy Booking</h3>
+                    <p>Book flights and hotels seamlessly with our simple interface.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>Best Prices</h3>
+                    <p>We provide competitive prices and exclusive travel deals.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>24/7 Support</h3>
+                    <p>Our support team is always available to assist you anytime.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="destinations" class="destinations">
+            <h2>Popular Destinations</h2>
+            <div class="destination-container">
+                <div class="card">
+                    <img src="images/download.jpg" alt="Beach Destination">
+                    <h3>Maldives</h3>
+                    <p>Experience crystal clear waters and white sandy beaches.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/mountain.jpg" alt="Mountain Destination">
+                    <h3>Switzerland</h3>
+                    <p>Enjoy breathtaking mountain views and scenic landscapes.</p>
+                </div>
+
+                <div class="card">
+                    <img src="images/city.jpg" alt="City Destination">
+                    <h3>Paris</h3>
+                    <p>Discover the city of love, culture, and iconic landmarks.</p>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <form>
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TravelGo. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.querySelector(".nav-links").classList.toggle("active");
+        }
+    </script>
+
+</body>
+</html>
